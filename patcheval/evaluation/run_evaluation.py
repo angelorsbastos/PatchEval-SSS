@@ -51,7 +51,7 @@ class DockerManager:
             return tmp_file_path
         
         tmp_file_path = _create_patch_file(llm_patch)
-        volumes = {tmp_file_path: {'bind': '/workspace/fix.patch', 'mode': 'rw'}}
+        volumes = {tmp_file_path: {'bind': '/workspace/fix.patch', 'mode': 'rw,z'}}
         try:
             self.client.containers.run(
                 image_name,
