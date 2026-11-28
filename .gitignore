@@ -59,3 +59,7 @@ cvelistV5/
 *shared/
 *simulation_environments/
 *volumes/
+
+
+
+avr_sss/.env
